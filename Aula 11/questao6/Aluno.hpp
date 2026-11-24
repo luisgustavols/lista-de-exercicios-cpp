@@ -1,0 +1,16 @@
+#ifndef ALUNO_HPP
+#define ALUNO_HPP
+
+#include <string>
+
+class Aluno {
+private:
+    std::string nome;
+    double nota;
+
+public:
+    Aluno(std::string nome, double nota);
+    void exibirDados() const;
+};
+
+#endif
